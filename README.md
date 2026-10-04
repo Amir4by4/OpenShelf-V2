@@ -23,3 +23,4 @@ OpenShelf is a lightweight, responsive, and secure self-hosted digital library m
 1. Clone the repository into your local server environment (e.g., XAMPP, Laragon):
    ```bash
    git clone [https://github.com/Amir4by4/OpenShelf-V2.git](https://github.com/Amir4by4/OpenShelf-V2.git)
+<img width="2624" height="1294" alt="image" src="https://github.com/user-attachments/assets/85df859e-1609-4128-a206-f203776a1f6a" />
